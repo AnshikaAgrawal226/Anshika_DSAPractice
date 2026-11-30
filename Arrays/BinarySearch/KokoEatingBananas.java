@@ -1,5 +1,6 @@
+package BinarySearch;
 public class KokoEatingBananas {
-    class Solution {
+    
     public int minEatingSpeed(int[] piles, int h) {
         int max =0;
         int minspeed = 0;
@@ -43,4 +44,4 @@ public class KokoEatingBananas {
 
     }
 }
-}
+
