@@ -1,4 +1,4 @@
-package BinarySearch;
+
 
 public class sqrtOfx {
     public int mySqrt(int x) {

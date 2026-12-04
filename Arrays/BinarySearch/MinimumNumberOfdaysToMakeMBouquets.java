@@ -1,4 +1,4 @@
-package BinarySearch;
+
 
 public class MinimumNumberOfdaysToMakeMBouquets {
     public int minDays(int[] bloomDay, int m, int k) {
